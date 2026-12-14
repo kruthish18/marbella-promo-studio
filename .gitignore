@@ -221,3 +221,9 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# marbella-promo-studio
+output/
+# other people's videos and images: keep them local
+reference/
+events/images/

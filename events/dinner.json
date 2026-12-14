@@ -1,0 +1,40 @@
+{
+  "title": "Marbella AI Frontier Dinner",
+  "date": "Wednesday, Dec 16, 2026",
+  "time": "7:00 – 9:00 PM EST",
+  "price": "$259 per person",
+  "audience": "Founders, investors and AI builders",
+  "location": "Hutong NYC, 731 Lexington Ave",
+  "register_url": "https://marbellaai.com/events/ai-frontier-dinner-dec16",
+  "cta_label": "Reserve your seat",
+  "highlights": [
+    "Hosted by Dr. Jason Dou, Founder & CEO of Marbella AI",
+    "A small, curated group",
+    "Seats strictly limited to 9 guests",
+    "Topic to be announced"
+  ],
+  "images": [
+    "library/dinner/gourmet-meal-and-white-wine-unsplash.jpg",
+    "library/dinner/11-depot-st-concord-united-states-unspla.jpg",
+    "library/dinner/elegant-dinner-table-unsplash.jpg",
+    "library/dinner/interior-of-a-restaurant-unsplash.jpg",
+    "library/dinner/rustic-restaurant-unsplash.jpg",
+    "library/dinner/restaurant-at-dusk-unsplash.jpg",
+    "library/dinner/new-york-city-in-november-2022-file-34.jpg",
+    "library/dinner/new-york-city-center-street-at-night-tim.jpg",
+    "library/dinner/manhattan-in-the-distance-unsplash.jpg",
+    "library/dinner/new-york-city-night.jpg",
+    "library/dinner/outdoor-wine-dinner-unsplash.jpg",
+    "library/dinner/table-of-wine-and-snacks-unsplash.jpg"
+  ],
+  "zh": {
+    "title": "Marbella AI 前沿晚宴",
+    "date": "2026年12月16日 周三",
+    "time": "晚 7:00–9:00（美东时间）",
+    "price": "每位 $259",
+    "audience": "创始人、投资人与 AI 开发者",
+    "location": "纽约 Hutong，731 Lexington Ave",
+    "cta_label": "预订席位",
+    "highlights": ["由 Marbella AI 创始人兼 CEO Dr. Jason Dou 主持", "小范围精选嘉宾", "仅限 9 位", "主题即将公布"]
+  }
+}

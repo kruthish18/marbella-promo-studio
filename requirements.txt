@@ -1,0 +1,10 @@
+yt-dlp[default]
+faster-whisper>=1.2
+av<17  # faster-whisper 1.2 fails with newer PyAV
+google-genai>=1.0
+edge-tts>=7.0
+moviepy>=2.2
+imageio-ffmpeg
+python-dotenv
+pillow
+numpy

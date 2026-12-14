@@ -1,0 +1,40 @@
+{
+  "title": "Future Medicine & AI Lab Winter Camp",
+  "date": "Dec 28, 2026 – Jan 2, 2027",
+  "time": "9:00 AM – 4:00 PM daily",
+  "price": "$1,999 tuition + $99 application fee",
+  "audience": "Grades 9–12 & college",
+  "location": "Boston, MA",
+  "register_url": "https://marbellaai.com/events/future-medicine-winter-camp-1week",
+  "cta_label": "Apply now",
+  "highlights": [
+    "Led by a Harvard Medical School professor mentor",
+    "In a Harvard Medical School–affiliated Mass General Hospital partner lab",
+    "Hands-on lab work, data and programming, AI in medicine",
+    "Ends with a research project presentation",
+    "Small cohort of 8 students at most"
+  ],
+  "images": [
+    "images/medicine/01.png",
+    "library/medicine/aphis-moore-air-base-in-texas-plant-prot.jpg",
+    "library/medicine/nhgri-researcher-uses-a-pipette-to-remov.jpg",
+    "library/medicine/scientist-looking-thorugh-microscope.jpg",
+    "library/medicine/stethoscope-and-laptop-computer-nci-vol.jpg",
+    "library/medicine/scientist-with-a-petri-dish-unsplash.jpg",
+    "library/medicine/boston-skyline-as-seen-from-cambridge.jpg",
+    "library/medicine/skyline-from-south-end-boston-ma-dsc0690.jpg",
+    "library/medicine/test-tubes-containing-chemicals.jpg",
+    "library/medicine/scientist-extracts-chorion-2.jpg",
+    "library/medicine/tumor-cells-and-normal-tissue-of-the-bre.jpg"
+  ],
+  "zh": {
+    "title": "未来医学与 AI 实验室冬令营",
+    "date": "2026年12月28日 – 2027年1月2日",
+    "time": "每天 9:00–16:00",
+    "price": "学费 $1,999 + 申请费 $99",
+    "audience": "9–12 年级及大学生",
+    "location": "波士顿",
+    "cta_label": "立即申请",
+    "highlights": ["哈佛医学院教授导师带领", "哈佛医学院附属麻省总医院合作实验室", "动手实验、数据与编程、医学中的 AI", "以研究课题展示收尾", "小班最多 8 人"]
+  }
+}

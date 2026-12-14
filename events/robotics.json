@@ -1,0 +1,40 @@
+{
+  "title": "AI & Robotics Winter Camp",
+  "date": "Dec 28–29, 2026",
+  "time": "9:15 AM – 4:00 PM daily",
+  "price": "$399 per student",
+  "audience": "Grades 4–9",
+  "location": "New York",
+  "register_url": "https://marbellaai.com/events/ai-robotics-winter-camp-2day",
+  "cta_label": "Register now",
+  "highlights": [
+    "Two full days with real robots",
+    "Three stations, three instructors",
+    "3D design, autonomous path coding, machine vision",
+    "Ends with a team showcase",
+    "About 12 students"
+  ],
+  "images": [
+    "images/robotics/01.jpg",
+    "library/robotics/mecanum-wheel-robot-with-an-arm.jpg",
+    "library/robotics/alex-knight-2017-01-30-unsplash.jpg",
+    "library/robotics/spmagtf-cr-af-moves-towards-3d-printing.jpg",
+    "library/robotics/code-on-computer-monitor-unsplash.jpg",
+    "library/robotics/macro-photograph-of-the-rp2350-microcont.jpg",
+    "library/robotics/laptop-coding-programs-unsplash.jpg",
+    "library/robotics/humanoid-robot-at-science-square-tsukuba-2.jpg",
+    "library/robotics/franck-v-512323-unsplash-44824348752.jpg",
+    "library/robotics/chemical-genomics-robot.jpg",
+    "library/robotics/humanoid-robot-at-science-square-tsukuba.jpg"
+  ],
+  "zh": {
+    "title": "AI 与机器人冬令营",
+    "date": "2026年12月28–29日",
+    "time": "每天 9:15–16:00",
+    "price": "每位学生 $399",
+    "audience": "4–9 年级",
+    "location": "纽约",
+    "cta_label": "立即报名",
+    "highlights": ["两天完整的真机器人体验", "三个站点、三位导师", "3D 设计、自主路径编程、机器视觉", "以团队展示收尾", "约 12 名学生"]
+  }
+}
