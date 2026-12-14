@@ -52,9 +52,9 @@ python library.py add robotics "File:Name.jpg"
 
 | Event | English | 中文 |
 | --- | --- | --- |
-| AI & Robotics Winter Camp | _add link_ | _add link_ |
-| Marbella AI Frontier Dinner | _add link_ | _add link_ |
-| Future Medicine & AI Lab Winter Camp | _add link_ | _add link_ |
+| AI & Robotics Winter Camp | [Watch](output/robotics_en.mp4) | [观看](output/robotics_zh.mp4) |
+| Marbella AI Frontier Dinner | [Watch](output/dinner_en.mp4) | [观看](output/dinner_zh.mp4) |
+| Future Medicine & AI Lab Winter Camp | [Watch](output/medicine_en.mp4) | [观看](output/medicine_zh.mp4) |
 
 ## Good to know
 
